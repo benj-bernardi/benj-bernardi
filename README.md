@@ -1,4 +1,4 @@
-# Opa, eu sou o Benj!
+# Olá, eu sou o Benj!
 
 ### Backend Student \| JavaScript • Node.js • Express • PostgreSQL
 

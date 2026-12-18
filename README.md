@@ -1,5 +1,3 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=100&section=header)
-
 # benj
 
 `$ whoami`
